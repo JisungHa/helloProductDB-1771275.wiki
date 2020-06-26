@@ -28,7 +28,7 @@ Spring Boot를 활용하여 Product에 대한 CRUD 메소드를 제공하는 RES
 <img src="https://user-images.githubusercontent.com/43136071/85820651-a72c1580-b7b1-11ea-934d-5ac98fc71b51.JPG" width="55%" height="55%">
 
 -Update (PUT): modify values of product with id=N
-* PUT http://localhost: 9090/api/v1/products/{id}
+* PUT http://localhost:9090/api/v1/products/{id}
 <img src="https://user-images.githubusercontent.com/43136071/85820651-a72c1580-b7b1-11ea-934d-5ac98fc71b51.JPG" width="55%" height="55%">
 
 -Delete (DELETE): delete product with id=N
