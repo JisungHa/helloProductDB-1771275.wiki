@@ -18,7 +18,7 @@ Spring Boot를 활용하여 Product에 대한 CRUD 메소드를 제공하는 RES
 
 -Retrieve/Get (GET):
 * Get full list of products: http://localhost:9090/api/v1/products
-<img src="https://user-images.githubusercontent.com/43136071/85818786-857c5f80-b7ac-11ea-8f4b-0eb570ccc070.JPG" width="45%" height="45%">
+<img src="https://user-images.githubusercontent.com/43136071/85818786-857c5f80-b7ac-11ea-8f4b-0eb570ccc070.JPG" width="55%" height="55%">
 
 
 * Get details of products with id=N: http://localhost:9090/api/v1/products/{id}
