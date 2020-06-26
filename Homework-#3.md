@@ -7,4 +7,4 @@ Spring Boot를 활용하여 Product에 대한 CRUD 메소드를 제공하는 RES
 * Postman을 활용하여 API 요청 및 응답 메시지를 보일 것
 
 1) Main URL: http://localhost:9090/api/v1/
-![1](\Users\hajis\Desktop\home3\1.jpg)
+![1](https://user-images.githubusercontent.com/43136071/85817569-46004400-b7a9-11ea-91e4-70f8165f896d.JPG)
