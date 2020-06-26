@@ -33,6 +33,6 @@ Spring Boot를 활용하여 Product에 대한 CRUD 메소드를 제공하는 RES
 
 -Delete (DELETE): delete product with id=N
 * DELETE http://localhost:9090/api/v1/products/{id}
-<img src="https://user-images.githubusercontent.com/43136071/85820651-a72c1580-b7b1-11ea-934d-5ac98fc71b51.JPG" width="55%" height="55%">
+<img src="https://user-images.githubusercontent.com/43136071/85833527-cedca700-b7cc-11ea-8318-383e8c26eb3d.JPG" width="55%" height="55%">
 
 ### 3) Spring Boot의 actuator를 활용하여 Products REST API에 대한 URL Mapping 정보를 캡쳐해서 보여라.
