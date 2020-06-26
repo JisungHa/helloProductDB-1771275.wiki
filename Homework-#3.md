@@ -36,4 +36,4 @@ Spring Boot를 활용하여 Product에 대한 CRUD 메소드를 제공하는 RES
 <img src="https://user-images.githubusercontent.com/43136071/85833527-cedca700-b7cc-11ea-8318-383e8c26eb3d.JPG" width="55%" height="55%">
 
 ### 3) Spring Boot의 actuator를 활용하여 Products REST API에 대한 URL Mapping 정보를 캡쳐해서 보여라.
-<img src="https://user-images.githubusercontent.com/43136071/85843861-cc824900-b7dc-11ea-84c9-d96873a2d0f2.JPG width="90%" height="90%">
+<img src="https://user-images.githubusercontent.com/43136071/85843861-cc824900-b7dc-11ea-84c9-d96873a2d0f2.JPG" width="90%" height="90%">
